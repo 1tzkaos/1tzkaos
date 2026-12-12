@@ -29,7 +29,7 @@ Pre-parsed OHLCV candles, swap events, and price streams across Solana DEXs, ser
 <!-- STATS:START -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img alt="Dexploit live stats: candles stored 1.5B, trading pairs 9.6M, token mints 8.7M, dex protocols 10. Updated 2026-12-11" src="assets/stats-light.svg" width="100%">
+  <img alt="Dexploit live stats: candles stored 1.5B, trading pairs 9.6M, token mints 8.8M, dex protocols 10. Updated 2026-12-12" src="assets/stats-light.svg" width="100%">
 </picture>
 <!-- STATS:END -->
 
@@ -87,12 +87,12 @@ A paper-trading simulator running several strategy configurations in parallel la
 ## Recently
 
 <!-- ACTIVITY:START -->
+- pushed to [`1tzkaos/docs`](https://github.com/1tzkaos/docs)
 - pushed to [`DexploitV1/Dexploit-MCP`](https://github.com/DexploitV1/Dexploit-MCP)
-- opened a PR in [`1tzkaos/docs`](https://github.com/1tzkaos/docs)
 - opened a PR in [`solana-foundation/awesome-solana-ai`](https://github.com/solana-foundation/awesome-solana-ai)
 - pushed to [`DexploitV1/Dexploit-Examples`](https://github.com/DexploitV1/Dexploit-Examples)
 
-<sub>updated 2026-12-11</sub>
+<sub>updated 2026-12-12</sub>
 <!-- ACTIVITY:END -->
 
 ---
