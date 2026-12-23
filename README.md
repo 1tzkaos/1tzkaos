@@ -29,7 +29,7 @@ Pre-parsed OHLCV candles, swap events, and price streams across Solana DEXs, ser
 <!-- STATS:START -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img alt="Dexploit live stats: candles stored 1.6B, trading pairs 10.3M, token mints 9.4M, dex protocols 10. Updated 2026-12-22" src="assets/stats-light.svg" width="100%">
+  <img alt="Dexploit live stats: candles stored 1.6B, trading pairs 10.4M, token mints 9.5M, dex protocols 10. Updated 2026-12-23" src="assets/stats-light.svg" width="100%">
 </picture>
 <!-- STATS:END -->
 
@@ -88,12 +88,12 @@ A paper-trading simulator running several strategy configurations in parallel la
 
 <!-- ACTIVITY:START -->
 - opened a PR in [`1tzkaos/docs`](https://github.com/1tzkaos/docs)
+- opened a PR in [`DexploitV1/Dexploit-Examples`](https://github.com/DexploitV1/Dexploit-Examples)
 - created [`1tzkaos/awesome-mcp-servers`](https://github.com/1tzkaos/awesome-mcp-servers)
 - opened an issue in [`chatmcp/mcpso`](https://github.com/chatmcp/mcpso)
 - opened a PR in [`punkpeye/awesome-mcp-servers`](https://github.com/punkpeye/awesome-mcp-servers)
-- pushed to [`DexploitV1/Dexploit-MCP`](https://github.com/DexploitV1/Dexploit-MCP)
 
-<sub>updated 2026-12-22</sub>
+<sub>updated 2026-12-23</sub>
 <!-- ACTIVITY:END -->
 
 ---
