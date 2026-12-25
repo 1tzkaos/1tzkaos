@@ -29,7 +29,7 @@ Pre-parsed OHLCV candles, swap events, and price streams across Solana DEXs, ser
 <!-- STATS:START -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img alt="Dexploit live stats: candles stored 1.6B, trading pairs 10.4M, token mints 9.5M, dex protocols 10. Updated 2026-12-24" src="assets/stats-light.svg" width="100%">
+  <img alt="Dexploit live stats: candles stored 1.6B, trading pairs 10.5M, token mints 9.6M, dex protocols 10. Updated 2026-12-25" src="assets/stats-light.svg" width="100%">
 </picture>
 <!-- STATS:END -->
 
@@ -87,13 +87,13 @@ A paper-trading simulator running several strategy configurations in parallel la
 ## Recently
 
 <!-- ACTIVITY:START -->
-- opened a PR in [`DexploitV1/Dexploit-Examples`](https://github.com/DexploitV1/Dexploit-Examples)
-- opened a PR in [`DexploitV1/Dexploit-MCP`](https://github.com/DexploitV1/Dexploit-MCP)
-- created [`1tzkaos/docs`](https://github.com/1tzkaos/docs)
-- opened a PR in [`yzfly/Awesome-MCP-ZH`](https://github.com/yzfly/Awesome-MCP-ZH)
-- opened a PR in [`AI4Finance-Foundation/Awesome_AI4Finance`](https://github.com/AI4Finance-Foundation/Awesome_AI4Finance)
+- pushed to [`1tzkaos/docs`](https://github.com/1tzkaos/docs)
+- created [`1tzkaos/awesome-quant`](https://github.com/1tzkaos/awesome-quant)
+- pushed to [`DexploitV1/Dexploit-MCP`](https://github.com/DexploitV1/Dexploit-MCP)
+- pushed to [`DexploitV1/Dexploit-Examples`](https://github.com/DexploitV1/Dexploit-Examples)
+- opened a PR in [`DexploitV1/dexploit-python`](https://github.com/DexploitV1/dexploit-python)
 
-<sub>updated 2026-12-24</sub>
+<sub>updated 2026-12-25</sub>
 <!-- ACTIVITY:END -->
 
 ---
