@@ -29,7 +29,7 @@ Pre-parsed OHLCV candles, swap events, and price streams across Solana DEXs, ser
 <!-- STATS:START -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img alt="Dexploit live stats: candles stored 1.6B, trading pairs 10.5M, token mints 9.6M, dex protocols 10. Updated 2026-12-25" src="assets/stats-light.svg" width="100%">
+  <img alt="Dexploit live stats: candles stored 1.6B, trading pairs 10.6M, token mints 9.7M, dex protocols 10. Updated 2026-12-26" src="assets/stats-light.svg" width="100%">
 </picture>
 <!-- STATS:END -->
 
@@ -87,13 +87,13 @@ A paper-trading simulator running several strategy configurations in parallel la
 ## Recently
 
 <!-- ACTIVITY:START -->
-- pushed to [`1tzkaos/docs`](https://github.com/1tzkaos/docs)
-- created [`1tzkaos/awesome-quant`](https://github.com/1tzkaos/awesome-quant)
+- opened a PR in [`1tzkaos/docs`](https://github.com/1tzkaos/docs)
 - pushed to [`DexploitV1/Dexploit-MCP`](https://github.com/DexploitV1/Dexploit-MCP)
 - pushed to [`DexploitV1/Dexploit-Examples`](https://github.com/DexploitV1/Dexploit-Examples)
+- created [`DexploitV1/dexploit-typescript`](https://github.com/DexploitV1/dexploit-typescript)
 - opened a PR in [`DexploitV1/dexploit-python`](https://github.com/DexploitV1/dexploit-python)
 
-<sub>updated 2026-12-25</sub>
+<sub>updated 2026-12-26</sub>
 <!-- ACTIVITY:END -->
 
 ---
